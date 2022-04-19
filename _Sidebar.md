@@ -7,7 +7,7 @@
 - [기획]()
   - [✅Requirements](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
   - [🥫DB schema](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
-  - [🖌️WireFrame](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
+  - [🖌️WireFrame](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/WireFrame)
   - [📖API](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
   - [📈 FlowChart](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
   - [🌐FinalAppView](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
