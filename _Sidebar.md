@@ -1,0 +1,14 @@
+- [🏠Home](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
+- 팀
+  - [🧑‍💻Developers](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
+  - [🤝🏻Teamrule](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
+- Tech
+  - [🛠️stack](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
+- [기획]()
+  - [✅Requirements](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
+  - [🥫DB schema](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
+  - [🖌️WireFrame](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
+  - [📖API](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
+  - [📈 FlowChart](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
+  - [🌐FinalAppView](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
+- [기술 레퍼런스](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
