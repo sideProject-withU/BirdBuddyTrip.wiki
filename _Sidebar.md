@@ -1,6 +1,6 @@
 - [🏠Home](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
 - 팀
-  - [🧑‍💻Developers](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
+  - [💻Developers](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
   - [🤝🏻Teamrule](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
 - Tech
   - [🛠️stack](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
