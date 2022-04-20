@@ -3,7 +3,7 @@
   - [💻Developers](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/Developers)
   - [🤝🏻Teamrule](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/TeamRule)
 - Tech
-  - [🛠️stack](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
+  - [🛠️Stack](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/Stack)
 - [기획]()
   - [✅Requirements](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/Requirement)
   - [🥫DB schema](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/DB)
