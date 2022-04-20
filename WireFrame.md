@@ -2,6 +2,7 @@
 
 <details>
 <summary> 초기 시안 </summary>
+
 > 고화질이라 로딩 시간이 걸립니다.
 
   ![20220418_160409](https://user-images.githubusercontent.com/91522788/164197631-f45af954-f666-4084-aefe-c9c457349692.jpg)
