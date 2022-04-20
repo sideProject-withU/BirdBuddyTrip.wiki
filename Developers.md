@@ -1,5 +1,5 @@
 # 팀원소개 
-> We are Bird Sparrows!
+> We are Junior Sparrows!
 
 
  ### 양지윤 [`jiyuunyang`](https://github.com/jiyuunyang)
