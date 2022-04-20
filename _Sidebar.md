@@ -5,7 +5,7 @@
 - Tech
   - [🛠️Stack](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/Stack)
 - 기획
-  - [✅Requirements](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/Requirement)
+  - [✅Requirements](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/Requirements)
   - [🥫DB schema](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/DB)
   - [🖌️Wire Frame](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/WireFrame)
   - [📖API](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/API)
