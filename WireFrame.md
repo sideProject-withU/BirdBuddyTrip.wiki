@@ -2,6 +2,7 @@
 
 <details>
 <summary> 초기 시안 </summary>
-![20220418_160409](https://user-images.githubusercontent.com/91522788/164196949-c09f7358-749b-4c25-93be-0ea5693f6332.jpg)
-![2](https://user-images.githubusercontent.com/91522788/164197000-f79ba984-1dfc-4619-b7fb-a0b24381cd88.jpg)
+![20220418_160409](https://user-images.githubusercontent.com/91522788/164197631-f45af954-f666-4084-aefe-c9c457349692.jpg)
+![2](https://user-images.githubusercontent.com/91522788/164197687-061ea314-ea37-4c3f-aba5-0e5b8e161297.jpg)
+
 </details>
