@@ -4,7 +4,7 @@
   - [🤝🏻Teamrule](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/TeamRule)
 - Tech
   - [🛠️Stack](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/Stack)
-- [기획]()
+- 기획
   - [✅Requirements](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/Requirement)
   - [🥫DB schema](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/DB)
   - [🖌️Wire Frame](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/WireFrame)
