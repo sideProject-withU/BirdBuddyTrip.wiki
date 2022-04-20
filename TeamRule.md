@@ -83,7 +83,7 @@ Add: [Client] #이슈번호 landing page
 * [Sever] DB  & 생성자 이름 Camel-case 사용 
 * [Client] 컴포넌트, 페이지는 Pascal-case 사용
 * space는 두 칸, 탭 사용 x
-* 오직 double quote만 사용, 템플릿 리터럴은 표현식 사용할때만 사용하세요.
+* 오직 double single quote만 사용, 템플릿 리터럴은 표현식 사용할때만 사용하세요.
 * var 는 사용하지 않습니다.
 * 키워드 다음엔 스페이스 하나를 띄워주세요.
 * 팀원의 코드 이해를 위해 적절한 주석 사용 해주세요
@@ -125,4 +125,4 @@ hotfix	|	hotfix/이슈번호 hotfix/#911		|dev에 선병합 후 메인에 병합
 <br>
 <img src="https://img.shields.io/badge/npm- v8.1.0-blue" alt="u cool"> 
 <br>
-<img src="https://img.shields.io/badge/prettier-v9.3.0-yellow" alt="u cool">
+<img src="https://img.shields.io/badge/prettier-v9.5.0-yellow" alt="u cool">
