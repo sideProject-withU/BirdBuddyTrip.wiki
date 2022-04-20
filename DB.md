@@ -1,0 +1,1 @@
+[DB 스키마 보러가기](https://dbdiagram.io/d/625e85972514c97903550f7a)
