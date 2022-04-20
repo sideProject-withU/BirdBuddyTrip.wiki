@@ -11,4 +11,4 @@
   - [📖API](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/API)
   - [📈 Flow Chart](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/FlowChart)
   - [🌐Final App View](https://github.com/sideProject-withU/BirdBuddyTrip/wiki/FinalAppView)
-- [기술 레퍼런스](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
+- [Reference](https://github.com/sideProject-withU/BirdBuddyTrip/wiki)
