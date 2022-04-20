@@ -9,7 +9,7 @@
   * 추후 작성
 
 
- ### 이채영 [`KAPUIST`](https://github.com/KAPUIST)
+ ### 이채영 [`sophie lee`](https://github.com/sophiecode1105)
 * position : Front-end
 * Stack: 
 * contributions
