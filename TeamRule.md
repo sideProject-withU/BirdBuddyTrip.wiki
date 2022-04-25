@@ -75,7 +75,7 @@ Add: [Client] #이슈번호 landing page
 `주요 규칙`
 
 * 변수이름, 파일 Camel-case 사용
-* [Sever] DB  & 생성자 이름 Camel-case 사용 
+* [Sever] DB 이름 Snake-case 사용, 생성자 이름은 Camel-case 사용 
 * [Client] 컴포넌트, 페이지는 Pascal-case 사용
 * space는 두 칸, 탭 사용 x
 * 오직 double single quote만 사용, 템플릿 리터럴은 표현식 사용할때만 사용하세요.
